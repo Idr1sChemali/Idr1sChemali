@@ -19,7 +19,9 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={inter.className}>
+        {/* We add the nav bar to the root layout so it appears on every page */}
         <NavBar />
+        {/* We wrap children with main tag for better semantics */}
         <main>{children}</main>
       </body>
     </html>
